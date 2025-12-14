@@ -1,0 +1,30 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background: #333666;
+}
+
+
+.json-div {
+    display: grid;
+    grid-template-columns: repeat(3, 5fr);
+    grid-template-rows: repeat(10, 6fr);
+}
+
+h1, p {
+    font-family: Arial, Helvetica, sans-serif;
+    color: azure;
+}
+
+.json-card .json-text{
+    font-family: Arial, Helvetica, sans-serif;
+    color: darkslategray;
+    font-weight: bold;
+    text-align:justify;
+}
+
+button {
+    color: #333666;
+    background-color: burlywood;
+    shape-outside: margin-box;
+}
